@@ -11,127 +11,16 @@ URL = "https://beneficios.internacional.cl/categoria/seccioneshome/restaurantes"
 LOG_DIR = Path("debug_html")
 LOG_DIR.mkdir(exist_ok=True)
 
-# ─── Comunas → Región ────────────────────────────────────────────────────────
-
-COMUNAS_A_REGION = {
-    # RM
-    "Santiago": "Región Metropolitana de Santiago",
-    "Providencia": "Región Metropolitana de Santiago",
-    "Las Condes": "Región Metropolitana de Santiago",
-    "Ñuñoa": "Región Metropolitana de Santiago",
-    "Vitacura": "Región Metropolitana de Santiago",
-    "La Florida": "Región Metropolitana de Santiago",
-    "Maipú": "Región Metropolitana de Santiago",
-    "Maipu": "Región Metropolitana de Santiago",
-    "Puente Alto": "Región Metropolitana de Santiago",
-    "San Bernardo": "Región Metropolitana de Santiago",
-    "Quilicura": "Región Metropolitana de Santiago",
-    "Pudahuel": "Región Metropolitana de Santiago",
-    "Peñalolén": "Región Metropolitana de Santiago",
-    "Penalolen": "Región Metropolitana de Santiago",
-    "La Reina": "Región Metropolitana de Santiago",
-    "Macul": "Región Metropolitana de Santiago",
-    "San Miguel": "Región Metropolitana de Santiago",
-    "Lo Barnechea": "Región Metropolitana de Santiago",
-    "Huechuraba": "Región Metropolitana de Santiago",
-    "Conchalí": "Región Metropolitana de Santiago",
-    "Conchali": "Región Metropolitana de Santiago",
-    "Recoleta": "Región Metropolitana de Santiago",
-    "Independencia": "Región Metropolitana de Santiago",
-    "Renca": "Región Metropolitana de Santiago",
-    "Cerro Navia": "Región Metropolitana de Santiago",
-    "Lo Prado": "Región Metropolitana de Santiago",
-    "Quinta Normal": "Región Metropolitana de Santiago",
-    "Estación Central": "Región Metropolitana de Santiago",
-    "Estacion Central": "Región Metropolitana de Santiago",
-    "Cerrillos": "Región Metropolitana de Santiago",
-    "Lo Espejo": "Región Metropolitana de Santiago",
-    "El Bosque": "Región Metropolitana de Santiago",
-    "La Pintana": "Región Metropolitana de Santiago",
-    "La Granja": "Región Metropolitana de Santiago",
-    "La Cisterna": "Región Metropolitana de Santiago",
-    "Pedro Aguirre Cerda": "Región Metropolitana de Santiago",
-    "San Joaquín": "Región Metropolitana de Santiago",
-    "San Joaquin": "Región Metropolitana de Santiago",
-    "San Ramón": "Región Metropolitana de Santiago",
-    "San Ramon": "Región Metropolitana de Santiago",
-    "Pirque": "Región Metropolitana de Santiago",
-    "San José de Maipo": "Región Metropolitana de Santiago",
-    "Melipilla": "Región Metropolitana de Santiago",
-    "Talagante": "Región Metropolitana de Santiago",
-    "El Monte": "Región Metropolitana de Santiago",
-    "Padre Hurtado": "Región Metropolitana de Santiago",
-    "Peñaflor": "Región Metropolitana de Santiago",
-    "Penaflor": "Región Metropolitana de Santiago",
-    "Buin": "Región Metropolitana de Santiago",
-    "Paine": "Región Metropolitana de Santiago",
-    # V Región
-    "Valparaíso": "Región de Valparaíso",
-    "Valparaiso": "Región de Valparaíso",
-    "Viña del Mar": "Región de Valparaíso",
-    "Vina del Mar": "Región de Valparaíso",
-    "Quilpué": "Región de Valparaíso",
-    "Quilpue": "Región de Valparaíso",
-    "Villa Alemana": "Región de Valparaíso",
-    "San Antonio": "Región de Valparaíso",
-    "Quillota": "Región de Valparaíso",
-    "Los Andes": "Región de Valparaíso",
-    # VIII Región
-    "Concepción": "Región del Biobío",
-    "Concepcion": "Región del Biobío",
-    "Talcahuano": "Región del Biobío",
-    "Chiguayante": "Región del Biobío",
-    "San Pedro de la Paz": "Región del Biobío",
-    "Hualpén": "Región del Biobío",
-    "Hualpen": "Región del Biobío",
-    "Penco": "Región del Biobío",
-    "Coronel": "Región del Biobío",
-    "Los Ángeles": "Región del Biobío",
-    "Los Angeles": "Región del Biobío",
-    # Ñuble
-    "Chillán": "Región de Ñuble",
-    "Chillan": "Región de Ñuble",
-    # II Región
-    "Antofagasta": "Región de Antofagasta",
-    "Calama": "Región de Antofagasta",
-    # IX Región
-    "Temuco": "Región de La Araucanía",
-    "Padre Las Casas": "Región de La Araucanía",
-    # X Región
-    "Puerto Montt": "Región de Los Lagos",
-    "Osorno": "Región de Los Lagos",
-    "Puerto Varas": "Región de Los Lagos",
-    # XIV Región
-    "Valdivia": "Región de Los Ríos",
-    # I Región
-    "Iquique": "Región de Tarapacá",
-    "Alto Hospicio": "Región de Tarapacá",
-    # XV Región
-    "Arica": "Región de Arica y Parinacota",
-    # III Región
-    "Copiapó": "Región de Atacama",
-    "Copiapo": "Región de Atacama",
-    # IV Región
-    "La Serena": "Región de Coquimbo",
-    "Coquimbo": "Región de Coquimbo",
-    # VI Región
-    "Rancagua": "Región del Libertador General Bernardo O'Higgins",
-    "San Fernando": "Región del Libertador General Bernardo O'Higgins",
-    # VII Región
-    "Talca": "Región del Maule",
-    "Curicó": "Región del Maule",
-    "Curico": "Región del Maule",
-    "Linares": "Región del Maule",
-    # XI Región
-    "Coyhaique": "Región de Aysén",
-    # XII Región
-    "Punta Arenas": "Región de Magallanes y de la Antártica Chilena",
-}
-
-_COMUNAS_LOWER = {c.lower(): c for c in COMUNAS_A_REGION}
-
-
 # ─── Carga de archivos de apoyo ───────────────────────────────────────────────
+
+def load_comunas() -> dict:
+    """Carga comunas.json y retorna dict {comuna: region}. Ignora la clave 'Comentario'."""
+    path = Path("comunas.json")
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {k: v for k, v in data.items() if k != "Comentario"}
+
 
 def load_malls() -> list:
     """Carga malls.json (secuencia de objetos JSON, no array) y retorna lista."""
@@ -408,13 +297,13 @@ def extraer_addresses_str(text: str) -> str:
     return ""
 
 
-def find_region_for_commune(commune: str) -> str:
+def find_region_for_commune(commune: str, comunas_map: dict, comunas_lower: dict) -> str:
     """Retorna la región oficial para una comuna dada."""
-    if commune in COMUNAS_A_REGION:
-        return COMUNAS_A_REGION[commune]
-    canonical = _COMUNAS_LOWER.get(commune.lower())
+    if commune in comunas_map:
+        return comunas_map[commune]
+    canonical = comunas_lower.get(commune.lower())
     if canonical:
-        return COMUNAS_A_REGION[canonical]
+        return comunas_map[canonical]
     return ""
 
 
@@ -430,13 +319,19 @@ def find_mall_for_address(direccion: str, mall_list: list) -> str:
     return ""
 
 
-def parse_sucursales(addresses_str: str, dias_list: list, mall_list: list) -> list:
+def parse_sucursales(
+    addresses_str: str,
+    dias_list: list,
+    mall_list: list,
+    comunas_map: dict,
+    comunas_lower: dict,
+) -> list:
     """
     Parsea la cadena 'calle 123, Comuna, calle 456, Local 1, Comuna, ...'
     en una lista de dicts con {direccion, comuna, region, dias, mall}.
 
     La clave para separar dirección de comuna es reconocer los tokens que
-    coinciden con una comuna chilena conocida (sin dígitos, nombre en mapa).
+    coinciden con una comuna chilena conocida (cargada desde comunas.json).
     """
     if not addresses_str:
         return []
@@ -450,12 +345,12 @@ def parse_sucursales(addresses_str: str, dias_list: list, mall_list: list) -> li
         if not part:
             continue
 
-        canonical_commune = _COMUNAS_LOWER.get(part.lower())
+        canonical_commune = comunas_lower.get(part.lower())
         if canonical_commune:
             # Este token es una comuna: cierra la dirección acumulada
             if current_parts:
                 direccion = ", ".join(current_parts).strip().upper()
-                region = find_region_for_commune(canonical_commune)
+                region = find_region_for_commune(canonical_commune, comunas_map, comunas_lower)
                 mall = find_mall_for_address(direccion, mall_list)
                 sucursales.append({
                     "direccion": direccion,
@@ -475,6 +370,8 @@ def parse_sucursales(addresses_str: str, dias_list: list, mall_list: list) -> li
 
 def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
     mall_list = load_malls()
+    comunas_map = load_comunas()
+    comunas_lower = {c.lower(): c for c in comunas_map}
     results = []
 
     with sync_playwright() as p:
@@ -532,7 +429,9 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
                 if not addresses_str:
                     addresses_str = extraer_addresses_str(detalle_descripcion)
 
-                sucursales = parse_sucursales(addresses_str, dias_list, mall_list)
+                sucursales = parse_sucursales(
+                    addresses_str, dias_list, mall_list, comunas_map, comunas_lower
+                )
 
                 # Ciudad = región de la primera sucursal (o vacío)
                 ciudad = sucursales[0]["region"] if sucursales else ""
