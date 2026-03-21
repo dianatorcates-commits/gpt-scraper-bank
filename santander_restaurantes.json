@@ -1,0 +1,3374 @@
+[
+  {
+    "Bancos": "Santander",
+    "Nombre": "Bar Nomade",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Antofagasta",
+    "Sucursales": [
+      {
+        "direccion": "Av. Republica de Croacia 026",
+        "comuna": "Antofagasta",
+        "region": "Región de Antofagasta",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/812/c7279615-0781-42d9-8e70-f8f0150ab25a/original/No_made.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Bar Nomade 40% dcto. todos los miércoles Bar Nomade Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local Av. Republica de Croacia 026, Antofagasta. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Bajo Tijuana",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Antofagasta",
+    "Sucursales": [
+      {
+        "direccion": "Av. República de Croacia 809",
+        "comuna": "Antofagasta",
+        "region": "Región de Antofagasta",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/810/16959d8a-a62a-4d11-82ab-82a2a0f49a42/original/Bajo_tijuana2.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Bajo Tijuana 40% dcto. todos los miércoles. Bajo Tijuana Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local Av. República de Croacia 809, Antofagasta. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Juan Cantina",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región del Biobío",
+    "Sucursales": [
+      {
+        "direccion": "Cochrane 1285",
+        "comuna": "Concepción",
+        "region": "Región del Biobío",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/829/ddba1a11-4442-4036-b247-061ff404ad9a/original/Juan_cantina2.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Juan Cantina 40% dcto. todos los miércoles. Juan Cantina Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Cochrane 1285, Concepción No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Sushi Home",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Av. Central 191",
+        "comuna": "Viña del mar",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/820/279f8293-3259-4b4f-80f2-435f13c4bc23/original/Sushi-home.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Sushi Home 40% dcto. todos los miércoles. Sushi Home Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Av. Central 191, Viña del mar. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Casa Reñaca",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Vicuña Mackenna 901",
+        "comuna": "Viña del Mar",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/817/36787006-d4b9-49a6-b134-a510f40ec935/original/Casa_ren_aca2.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Casa Reñaca 40% dcto. todos los miércoles. Casa Reñaca Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Vicuña Mackenna 901, Viña del Mar. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Qnto",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región del Biobío",
+    "Sucursales": [
+      {
+        "direccion": "Bahamondes 89",
+        "comuna": "Concepción",
+        "region": "Región del Biobío",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/822/e9622d10-1bca-41d3-93f4-ae0050bee836/original/QNTO1.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Qnto 40% dcto. todos los jueves Qnto Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander. Válido en local. Bahamondes 89, Concepción. No acumulable con otras promociones. Descuento máximo por pedido de $100.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Da Allesandro",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Los Lagos",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vicente Perez rosales 1241",
+        "comuna": "Puerto Varas",
+        "region": "Región de Los Lagos",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/766/605abf1f-f562-4d4b-9166-1aa85823c908/original/Logo_DaAlessandro.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Da Allesandro 40% dcto. todos los jueves Da Allesandro Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander. Válido en local. Av. Vicente Perez rosales 1241, Puerto Varas No acumulable con otras promociones. Descuento máximo por pedido de $100.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Tia Jasnita",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/841/eb8fd0eb-224e-4195-9a3b-379c309468ef/original/Untitled_design_4_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Tia Jasnita 40% dcto. todos los lunes Tia Jasnita Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "El gran museo peruano",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Lo Gallo 1766",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/887/e265871b-8ed6-4e2c-9b49-c0be4f6fb038/original/Untitled_design_5_1_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "El gran museo peruano 40% dcto. todos los lunes El gran museo peruano Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Lo Gallo 1766, Vitacura. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Piano Gourmet",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Padre Hurtado Nte 77",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/773/709b5642-9948-4da1-ae25-bc303d00dcfe/original/Untitled_design.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Piano Gourmet 40% dcto. todos los martes. Piano Gourmet Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Av. Padre Hurtado Nte 77, Las Condes. No acumulable con otras promociones. Descuento máximo por pedido de $50.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Soho Thai",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/826/2bae80ec-14dd-494b-956a-3faf5c6dcf73/original/Logo-Soho-Thai.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Soho Thai 40% dcto. todos los jueves Soho Thai Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Kevin Bacon",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "METROPLITANA",
+    "Sucursales": [
+      {
+        "direccion": "Kennedy 5601, piso 4 terraza",
+        "comuna": "Las Condes",
+        "region": "METROPLITANA",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/779/25c1fb66-3649-4d76-8ba0-4a8442b71cfb/original/KevinBacon1.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Kevin Bacon 30% dcto. todos los miércoles. Kevin Bacon Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Av. Pdte. Kennedy 5601, piso 4 terraza, Las Condes. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Jerónimo",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Vitacura",
+    "Sucursales": [
+      {
+        "direccion": "Alonso de Córdova 4355",
+        "comuna": "Vitacura",
+        "region": "",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/781/1c4b80a2-ea3b-404b-8a73-a2982f9a4471/original/Untitled_design_1_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Jerónimo 50%. dcto. todos los lunes Cocina del mundo Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Alonso de Córdova 4355, Vitacura. Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los lunes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Miscelaneo",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Santa María 5870",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/793/11a14344-2c1e-4047-aeac-7ad9b94fdacc/original/Copia_de_Untitled_design_4_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Miscelaneo 50%. dcto. todos los viernes Comida para compartir Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Santa María 5870, Vitacura. Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los viernes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Vapiano",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes",
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/322/339b596d-3253-43d1-bdbd-6f235e7b0067/original/Logo_Vapiano_1_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Vapiano 40% dcto. todos los martes y jueves Cadena internacional de comida italiana Válido con Tarjetas de Crédito y Débito Santander. Válido presencial No acumulable a otras promociones. Descuento máximo es de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Cascade Bistró",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Costanera Sur S.J.E. de Balaguer 6400 local 8",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/343/fa6ca1f9-6e4c-44c3-a8d0-884fffe46381/original/Logo_Cascade.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Cascade Bistró 40%. dcto. todos los jueves Calidad, más de 50 años de tradición y una renovada carta Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para compras en local. Costanera Sur S.J.E. de Balaguer 6400 local 8, Vitacura No acumulable a otras promociones. Descuento máximo por pedido de $40.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "1213",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Tobalaba #1213",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Av. Pedro de Valdivia #2785",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "domingo"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/243/ffb111b1-c750-419c-a645-0b2729d05ac7/original/1213_logo.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "1213 40% dcto. todos los domingos Los mejores Sánguches & Hamburguesas Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Av. Tobalaba #1213 y Av. Pedro de Valdivia #2785 No acumulable con otras promociones. Tope de descuento de $40.000. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Hitomi Tomi",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Tobalaba 947",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/250/40b9d554-8dd8-413f-8bce-12e45a956c14/original/Hitomi_Tomi_logo.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Hitomi Tomi 40% dcto. todos los viernes Descubre los sabores de Asia en Hitomi Tomi Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Av. Tobalaba 947, Providencia No acumulable con otras promociones. Tope de descuento de $40.000. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Kato",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Isidora Goyenechea 3275",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "sabado"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "sabado"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/286/c6a70e02-d39b-44f0-9c13-c9bb4879c973/original/Logo_Kato.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Kato 50% dcto. todos los sábados Asian Tasty Caos Sabores de Asia, diseño y actitud Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido en local. Isidora Goyenechea 3275, Las Condes No acumulable con otras promociones. Tope de descuento de $50.000. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los sábado desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Santa Brasa",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Santa Elena 671",
+        "comuna": "Concón",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/057/965/0821d5a6-6e8c-4772-814f-03a0f9dd40dc/original/Logo1_SantaBrasa.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Santa Brasa 50% dcto. todos los miércoles Increíbles cortes de carne. Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Santa Elena 671, Concón Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los lunes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "De Barrio",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Italia 1484",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/057/831/9dbec10f-1212-43d2-aad5-7fdb3838df01/original/Logo_DeBarrio.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "De Barrio 30% dcto. todos los miércoles. Fuente de soda, cocina chilena de barrio Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Av. Italia 1484, Providencia No acumulable con otras promociones. Descuento máximo por pedido de $40.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Pizzería Capri",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Avenida El Rodeo 13.052",
+        "comuna": "Lo Barnechea",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Gerónimo Alderete 1423",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/057/827/db644f41-7709-4eba-9c45-8b05fc9cb2d0/original/Logo_Capri_Pizzeria.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Pizzería Capri 40% dcto. todos los martes Disfruta de la comida italiana como pizzas, pastas y más Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local y online con retiro en tienda. Avenida El Rodeo 13.052, Lo Barnechea Gerónimo Alderete 1423, Vitacura No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Bardot",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Piso 1, Parque Titanium",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/057/821/063e37d4-92d4-420a-af68-ff593f70ae04/original/Logo_Bardot.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Bardot 40%. dcto. todos los lunes Eat an Dance Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Piso 1, Parque Titanium, Las Condes. Tope de descuento de $100.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Delivery Gourmet",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Partenón 1727",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Av. Francisco Bilbao 2752",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Roberto Espinoza 718",
+        "comuna": "Santiago Centro",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/733/9f57f41f-6edf-4f65-b39b-5d050b5a6e81/original/Logo_Delivery-gourmet.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Delivery Gourmet 30% dcto. todos los miércoles Tus comidas favoritas en un solo pedido Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Partenón 1727, Vitacura / Av. Francisco Bilbao 2752, Providencia / Roberto Espinoza 718, Santiago Centro No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Curry",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Partenón 1727",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Av. Francisco Bilbao 2752",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Roberto Espinoza 718",
+        "comuna": "Santiago Centro",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/730/0cd83e95-dd5f-4616-a42e-65224f5ec5f4/original/Logo_Curry.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Curry 30% dcto. todos los miércoles Comida Tailandesa Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local. Partenón 1727, Vitacura / Av. Francisco Bilbao 2752, Providencia / Roberto Espinoza 718, Santiago Centro No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Rocoto",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Francisco Bilbao 2752",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Roberto Espinoza 718",
+        "comuna": "Santiago Centro",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/728/73b47e3a-b396-446b-9739-d12ead49dbac/original/Logo_Rocoto.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Rocoto 30% dcto. todos los miércoles Sabores peruanos auténticos en tu hogar Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery web y retiro en local Partenón 1727, Vitacura / Av. Francisco Bilbao 2752, Providencia / Roberto Espinoza 718, Santiago Centro No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "La Maestranza",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av.Vitacura 5468",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Presidente Kennedy 9001",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "domingo"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/726/e3b34373-0285-48dd-b77e-6edf18b0cc4d/original/Logo_La-maestranza.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "La Maestranza 40% dcto. todos los domingos Hamburguesas premium Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av.Vitacura 5468, Las Condes. Presidente Kennedy 9001, Vitacura. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "La Isla Terraza",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Tarapacá",
+    "Sucursales": [
+      {
+        "direccion": "Av. Playa Brava 3326",
+        "comuna": "Iquique",
+        "region": "Región de Tarapacá",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/715/431ecc0d-fafd-4d70-8bcc-6c056ad1aa77/original/Logo_LaIslaTerraza.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "La Isla Terraza 40% dcto. todos los miércoles. Empieza en el primer vistazo y termina con el último bocado Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av. Playa Brava 3326, Iquique No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Baqueano",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de La Araucanía",
+    "Sucursales": [
+      {
+        "direccion": "Hochstetter 1001",
+        "comuna": "Temuco",
+        "region": "Región de La Araucanía",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/795/c39e8e9a-f489-4cf2-a16e-b36f76d13d0d/original/Logo_Baqueano.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Baqueano 40% dcto. todos los miércoles Las mejores carnes asadas Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Hochstetter 1001, Temuco. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "El Valenciano",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Mercado Urbano de Tobalaba",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Froilan Roa 2705",
+        "comuna": "Florida",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "domingo"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/387/f054ace3-c478-4bc2-af82-5969b8795369/original/Logo_ElValenciano.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "El Valenciano 40% dcto. todos los domingos Fusiona las mejores Paellas y tapas Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Mercado Urbano de Tobalaba, Providencia. Froilan Roa 2705, Florida. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Social Bar",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vitacura 3396",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/393/a5860c42-6881-45ff-a420-898b416ca399/original/Logo_SocialBar.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Social Bar 40% dcto. todos los lunes Burgas, drinks y el good food mood que ya amas. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local Av. Vitacura 3396, Vitacura No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Prístino",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "El Coihue 3807",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/056/395/250a4d75-6f1e-4032-af50-c45f264fe061/original/Logo_Pristino.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Prístino 40% dcto. todos los viernes Preparaciones chilenas gourmet Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander. Válido en local. El Coihue 3807, Vitacura. No acumulable a otras promociones. Descuento máximo por pedido de $100.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Casa Vitalis",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vitacura 8133",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "sabado"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "sabado"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/058/289/8188c646-5cee-46ef-82d2-7800bb10fe07/original/Logo_Casa_Vitalis.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Casa Vitalis 40% dcto. todos los sábados Casa Vitalis, su carta destaca por platos para compartir, sabores frescos y una coctelería de autor que sorprende. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av. Vitacura 8133, Vitacura. No acumulable a otras promociones. Pide tu descuento al momento de pagar. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Madre Pizza",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Pedro Calvo Barros 5338",
+        "comuna": "Ñuñoa",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/784/ef031afa-71f9-4c52-be16-99e55c89ae69/original/Logo_MadrePizza.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Madre Pizza 40% dcto. todos los viernes. Pizza artesanal con masa madre Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local con retiro en tienda o delivery propio. Pedro Calvo Barros 5338, Ñuñoa. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl ​​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Streat Burger",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/771/4f46a1b8-7841-4684-9b19-3c7e20b80a45/original/Logo_StreatBurger.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Streat Burger 40% dcto. todos los miércoles. Streat Makes You Happy Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en locales presenciales y en delivery a través de PedidosYa Válido en locales Santiago y Carretera. Válido dos cupones semanales por persona. Excluye categoría helados y combo full. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "AM Dulcería",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Alonso Córdova 3772",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "José Alcalde Delano 10660",
+        "comuna": "La Dehesa",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/147/dd40188d-82c0-4fea-8db5-628dbf96c67b/original/500x800_1_.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "AM Dulcería 40% dcto. todos los miércoles. Dulcería chilena con mas de 45 años en el mercado que busca rescatar la pastelería tradicional y darle un toque actual. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para compras en local y en www.am.cl Alonso Córdova 3772, Vitacura y José Alcalde Delano 10660, La Dehesa. No acumulable con otras promociones. Excluye productos que no son de marca AM: Barquillería, Horno dominga, D Cuento. Aplica solo a boletas. Descuento máximo por pedido de $40.000 Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Expendio Montt",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Manuel Montt 727",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/141/86504300-ac2a-4e99-8fa5-61e7047bef39/original/Logo_Expendio.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Expendio Montt 30% dcto. todos los miércoles. Los mejores tacos y cervezas Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Manuel Montt 727, Providencia. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Bar Porfirio",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Manuel Montt 697",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/139/d4fced7d-87ce-48e8-8308-bcdd1fd7352f/original/Logo_BarPorfolio_1_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Bar Porfirio 30% dcto. todos los miércoles. Tacos, tragos y pura buena onda para cortar la semana con sabor Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Manuel Montt 697, Providencia. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Kento Sushi",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Presidente Kennedy 9001",
+        "comuna": "Alto las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": "Mall Alto Las Condes"
+      },
+      {
+        "direccion": "Av. Vitacura 5460",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/055/137/69116eb1-4d45-4654-8f2f-d9118107b103/original/Logo_kento_1_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Kento Sushi 30% dcto. todos los miércoles. Los mejores sushi, nikkei, Sin arroz, Vegetarianos, Ceviche y más Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Parque Arauco, Alto las Condes y Av. Vitacura 5460 No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Hijo del Inca",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Príncipe de Gales 6992",
+        "comuna": "La Reina",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/054/393/15454246-21f0-40c0-87ad-d6672c1b4297/original/Logo_Hijodel_inca.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Hijo del Inca 40% dcto. todos los miércoles Restaurante peruano. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para compras en local. Príncipe de Gales 6992, La Reina. No acumulable con otras promociones. Descuento máximo por pedido de $40.000 Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Piwén",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.piwen.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "25%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/054/346/47a57215-0813-4589-bdba-652ae50eea89/original/Logo_Piwen.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Piwén 25% dcto. todos los miércoles. Frutos secos de la mejor calidad Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en locales y www.piwen.cl Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento. Para hacer efectivo el descuento debes mostrar y pagar con tus Tarjetas Santander. Excluye box de regalo. No acumulable con otras promociones. Sin tope de descuento. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Dagan",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Nueva Costanera 3750",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/853/7fdceb7c-35b2-479a-81ff-82181b5900cd/original/Logo_Degan.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Dagan 50%. dcto. todos los martes Comida de algún lugar del mediterráneo. Inspirada en la cultura que comparten Europa, Asia y África. Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Av. Nueva Costanera 3750, Vitacura. Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los martes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Le Vice Chocolat",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.levicechocolat.com",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/337/23d63453-c438-442f-b0e3-0d56334eb717/original/Logo_LeVice.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Le Vice Chocolat 40% dcto. todos los jueves. Exquisitos chocolates de la más alta calidad, elaborados con ingredientes seleccionados cuidadosamente y un toque artesanal. Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en tiendas y www.levicechocolat.com Sin tope de descuento. No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Berlin Döner Kebab",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/328/6f8c5387-6ebe-4f4e-b19f-55a4d42b76a5/original/Logo_Berlin_DK.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Berlin Döner Kebab 40% dcto. todos los miércoles Restaurant de sandwich turco-alemanes Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Guachita Culebra",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "General Flores 180",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/324/55c189cf-690f-4b8d-b9b7-49929cfa8fc7/original/Logo_GuachitaCulebra.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Guachita Culebra 40% dcto. todos los jueves Diversión y sabor se fusionan en una experiencia única. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. General Flores 180, Providencia. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Chicken Love You",
+    "Tipo": "Tarjetas de Crédito Santander Válido para consumo en locales y online",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/316/ec64d2e7-9294-4eb2-98c3-10296f56c777/original/Logo_ChickenLoveYou.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Chicken Love You 40% dcto. todos los miércoles Los mejores sandwich de pollo frito. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander Válido para consumo en locales y online. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000 Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Se excluyen propinas, menús y happy hours. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Juan Esparraguito",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.juanesparraguito.com",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/053/435/cc5b09ae-5dfe-4603-b845-7583434c4144/original/Logo2_JuanEsparraguito.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Juan Esparraguito 30% dcto. todos los miércoles. Mucho más que frutas y verduras, productos de temporada y seleccionados uno a uno Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido en www.juanesparraguito.com No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu tarjeta como código de descuento. Descuento máximo por pedido de $100.000 Exclusivo en frutas y verduras. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Gracielo Bar",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Cirujano Guzmán 194",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/052/370/909d0c1c-f83f-451e-8d58-505e87d63a00/original/Logonuevo_Gracielo.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Gracielo Bar 40% de dcto. todos los viernes Carta variada con opciones vegetarianas y coctelería del autor Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Cirujano Guzmán 194, Providencia. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Oh Bok",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vitacura 4085",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Av. Vitacura 7261",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/051/427/9d30c13f-94fd-4abe-b371-c8cd93632a0a/original/Logo_OhBok.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Oh Bok 40% dcto. todos los jueves Autentica parrilla Koreana Recuerda: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av. Vitacura 4085 y Av. Vitacura 7261,Vitacura Tope de descuento de $40.000. Pide tu descuento al momento de pagar. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Maillard",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Nueva Costanera 3802",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/051/425/01e8bc8b-6f94-481b-a5e0-cfe1b32f18e1/original/Logo_Maillard-01.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Maillard 40% dcto. todos los martes Bar de carnes y cocteles del autor Recuerda: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Nueva Costanera 3802, Vitacura Tope de descuento de $100.000. Pide tu descuento al momento de pagar. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026. Condiciones y Restricciones Descuentos válidos desde el 01 de marzo de 2025 hasta el 31 de mayo de 2025 para consumos realizados en el establecimiento en horario de atención de público, desde la hora de apertura del día de la semana en beneficio a la hora de cierre del establecimiento. Exclusivo para clientes que paguen con Tarjetas de Crédito Santander de American Express elegibles y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (incluyendo bebidas y postre, excluyendo propina y cigarrillos) con un tope de $50.000 diarios por cuenta, por mes y respecto de un mismo consumo. El consumo podrá pagarse utilizando más de una Tarjeta American Express® mientras todas las Tarjetas sean American Express y estén incluidas en el beneficio y respetando el tope de $50.000 de descuento por cuenta. NO ESTÁ PERMITIDO DIVIDIR LA CUENTA O MESA PARA USAR MÁS DE UNA VEZ EL BENEFICIO. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos. Descuento no acumulable e intransferible. No válido para delivery o pedidos a través de plataformas de pedido externas. El comercio se reserva el derecho de aplicar o no el beneficio en días festivos, comerciales (tales como día de la madre, día de los enamorados, día del padre, etc..) y feriados. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Secretos del Mar",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Antofagasta",
+    "Sucursales": [
+      {
+        "direccion": "Balmaceda 2705",
+        "comuna": "Antofagasta",
+        "region": "Región de Antofagasta",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/051/421/4427dbb6-28da-46d9-b128-2f05e90150d8/original/Logo_Secretosdelmar_negro.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Secretos del Mar 40% dcto. todos los miércoles Pescados y mariscos Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido en local. Balmaceda 2705, Antofagasta No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $100.000. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "El Mundo del Vino",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.elmundodelvino.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/970/29b31161-8aa2-4f4d-bc53-f7e7e23f1e16/original/logo_el_mundo_del_vino_.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "El Mundo del Vino 40% dcto. todos los lunes en viñas seleccionadas. ¡El mejor vino para ti! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para compras en local y www.elmundodelvino.cl No acumulable a otras promociones. En viñas seleccionadas: Baron Philippe, Cono Sur, Tres Palacios, Ventisquero, Las Veletas, Miguel Torres, Terranoble. Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento. Descuento máximo por pedido de $100.000 Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Bozzo",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://bozzochocolates.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/052/372/c6ecb291-fe6a-4d8b-affa-5721f6944cad/original/logo_bozzo.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Bozzo 40% dcto. todos los martes en bozzochocolates.cl y 20% dcto. en tiendas ¡Disfruta los mejores chocolates, receta de tradición italiana! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en www.bozzochocolates.cl y presencial. No acumulable a otras promociones. Para obtener el descuento realiza el pago con tu Tarjeta Santander por mercado pago. Para hacer efectivo el descuento debes mostrar y pagar con tus Tarjetas Santander. Descuento máximo por pedido de $40.000. Descuento aplica solamente para personas naturales. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Mirazú",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Av. Borgoño 15460",
+        "comuna": "Reñaca",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/984/9d078a27-3c34-4cf3-837f-9712918c2be9/original/Logo_Mirazu2.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Mirazú 40%. dcto. todos los viernes Vive una experiencia culinaria extraordinaria en Cocina Peruana Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Av. Borgoño 15460, Reñaca. Tope de descuento de $100.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Tropicalia",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vitacura 5.336",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/979/04015f6d-55f4-4500-a84f-c95fe4d63cc6/original/Logo_Tropicalia.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Tropicalia 40%. dcto. todos los miércoles Beer Garden escondido con linda decoración Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av. Vitacura 5.336, Vitacura. Tope de descuento de $40.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Hashigo",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de La Araucanía",
+    "Sucursales": [
+      {
+        "direccion": "Vicuña Mackena 531",
+        "comuna": "Temuco",
+        "region": "Región de La Araucanía",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/914/5702c15d-3e68-4b4d-bebd-3aa6ba4f90b8/original/Logo_Hashigo.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Hashigo 40%. dcto. todos los martes El mejor sabor de la comida japonesa Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Vicuña Mackena 531, Temuco. Tope de descuento de $100.000. Pide tu descuento al momento de pagar. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "El Taller",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. La Dehesa 1570",
+        "comuna": "Lo Barnechea",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Av. Apoquindo 2730",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $15.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/912/1bd0b0df-0077-4572-ad7f-07279fae0c0f/original/Logo_ElTaller.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "El Taller 40% dcto. todos los martes Helados Artesanales de Alta Calidad, reconocidos entre los mejores del Mundo Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido para consumo en locales y www.eltallerchile.cl Av. Providencia 1467, Providencia. Av. La Dehesa 1570, Lo Barnechea. Av. Apoquindo 2730, Las Condes. Tope de descuento de $15.000. Para compras presenciales pide tu descuento al momento de pagar. Para compras online ingresa los 6 primeros dígitos de tu tarjeta como código de descuento. No acumulable a otras promociones. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Ciros",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Isidora Goyenechea 2971",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "sabado"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "sabado"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/050/903/03b3a442-1783-4c64-8618-a720d7d65fac/original/Logo_Ciros.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Ciros 40% dcto. todos los sábados Comida chilena y de ultramar Recuerda: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Isidora Goyenechea 2971, Las Condes. Tope de descuento de $40.000. Pide tu descuento al momento de pagar. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "ICA",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Isidora Goyenechea 2939",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/048/909/b6f734d6-1641-4c42-beae-d7b6d94dec35/original/Logo_Ica_500x800_V1_1_.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "ICA 40% dcto. todos los viernes Sabor y sazón, el secreto de la Cocina Peruana Criolla. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local. Isidora Goyenechea 2939, Las Condes. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl ​​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "KA",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Avenida Borgoño 16455",
+        "comuna": "Cochoa",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/048/422/15bef974-c58a-4e22-9124-e840818a49dd/original/Logo_ka-21.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "KA 50%. dcto. todos los lunes Disfruta de sushi, comida mediterránea y oriental Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Avenida Borgoño 16455, Cochoa. Tope de descuento de $50.000. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los lunes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Demencia",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Vitacura 3520",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/048/381/948b6365-ce9c-4675-8dad-534bfbdad615/original/Logo_Demencia.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Demencia 50%. dcto. todos los miércoles Decoración circense y alta gastronomía, coctelería de autor y shows en vivo. Recuerda que: Exclusivo pagando con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Av. Vitacura 3520, Vitacura. Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los miércoles desde desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "La Hacienda Machalí",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región del Libertador General Bernardo O'Higgins",
+    "Sucursales": [
+      {
+        "direccion": "Camino La Hacienda Nº50 (7,44 km)",
+        "comuna": "Machalí",
+        "region": "Región del Libertador General Bernardo O'Higgins",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/509/0eaed30f-cc79-4dee-9468-6770340a0751/original/Logo_LaHacienda.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "La Hacienda Machalí 40% dcto. todos los martes Exquisitos platos de cocina chilena. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Camino La Hacienda Nº50 (7,44 km), Machalí. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl ​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Restaurante Hotel AWA",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Los Lagos",
+    "Sucursales": [
+      {
+        "direccion": "Ruta 225, Km. 27",
+        "comuna": "Puerto Varas",
+        "region": "Región de Los Lagos",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/500/0fe6083b-ab5b-41df-a849-b81f5280f977/original/Logo_Awa.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Restaurante Hotel AWA 40% dcto. todos los jueves Cocina contemporánea con platos internacionales con técnicas tradicionales locales. Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Ruta 225, Km. 27, Puerto Varas. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl ​​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Rocker Burger",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región del Maule",
+    "Sucursales": [
+      {
+        "direccion": "Dos Ote.1284",
+        "comuna": "Talca",
+        "region": "Región del Maule",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/522/1bf40a12-613b-4ef9-bd20-178d265b4362/original/logo_rocker_burger_2.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Rocker Burger 40% dcto. todos los miércoles. Prueba las hamburguesas con queso campesino fresco Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local y rockerburger.cl Cuarenta y Dos Ote.1284, Talca No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl ​​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Cosecha del Mar",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Lo Barnechea",
+    "Sucursales": [
+      {
+        "direccion": "Av. La Dehesa 2035",
+        "comuna": "Lo Barnechea",
+        "region": "",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Carlos Silva Vildosola 9073",
+        "comuna": "La Reina",
+        "region": "",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Decher 161",
+        "comuna": "Puerto Varas",
+        "region": "",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      },
+      {
+        "direccion": "Tomás Rogers 143",
+        "comuna": "Puerto Natales",
+        "region": "",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/242/fbf9b8ee-333f-45e1-9935-ac368e3f816c/original/logo_cosecha_del_mar.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Cosecha del Mar 40% dcto. todos los viernes ¡Explora el mundo del salmón! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido en local. Av. La Dehesa 2035, Lo Barnechea. Carlos Silva Vildosola 9073, La Reina. Decher 161, Puerto Varas. Tomás Rogers 143, Puerto Natales. Tope de dcto. $100.000 No acumulable a otras promociones. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Barra Andalúe",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región del Biobío",
+    "Sucursales": [
+      {
+        "direccion": "Av. Andalue 2295 local 1",
+        "comuna": "Concepción",
+        "region": "Región del Biobío",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/069/e3b4ac91-da96-4dab-8258-d086e124dd0e/original/Logo_BarraAndalue.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Barra Andalúe 40% dcto. todos los miércoles. ¡Disfruta de la mejor gastronomía y tragos de autor de San Pedro de la Paz! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local, delivery y retiro. Av. Andalue 2295 local 1, Concepción No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Pistacho",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Los Lagos",
+    "Sucursales": [
+      {
+        "direccion": "Strip Center Portal Las Quemas local 15",
+        "comuna": "Osorno",
+        "region": "Región de Los Lagos",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/046/06ce472c-db77-4533-816a-06be9e1de8c5/original/Logo_PISTACHO.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Pistacho 40% dcto. todos los miércoles. Prueba una variada carta con cafés, tortas, hamburguesas, tragos y más. Recuerda: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Strip Center Portal Las Quemas local 15, Osorno. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Dominga Nikkei",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "El Rodeo 12699",
+        "comuna": "Lo Barnechea",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/104/d8338db3-818b-4a26-a161-da3f26928ca7/original/Logo_nuevo_Dominga.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Dominga Nikkei 50%. dcto. todos los jueves Sushi Nikkei, Omakase, Coctelería de autor asiática y mucho más. Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. El Rodeo 12699, Lo Barnechea. Tope de descuento de $50.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Visitar página Condiciones y Restricciones Descuento válido todos los jueves desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Verde Sazón",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Miguel claro 1873",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/020/cc669263-901f-4faa-8729-4b9247aeb7df/original/Logo_VerdeSazon.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Verde Sazón 40% dcto. todos los jueves ¡Disfruta de comida vegetariana/vegana! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Miguel claro 1873, Providencia No acumulable a otras promociones. Descuento máximo por pedido de $100.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "La Cocina de Javier",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av Vitacura 7482",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/998/ca1e4402-1958-4f96-b87b-ba0ec2d7db85/original/Logo_LaCocinadeJavier.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "La Cocina de Javier 40% dcto. todos los martes Tradicional preparación española Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av Vitacura 7482, Vitacura. No acumulable a otras promociones. Descuento máximo por pedido de $40.000. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Caoba Bar",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Alonso de Córdova 4156",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/987/fedc6a64-90c7-4a11-9361-664ef4c626d9/original/Logo_CaobaBar.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Caoba Bar 40% dcto. todos los lunes ¡Disfruta de un increíble bar! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. . Válido para consumo en local. Alonso de Córdova 4156, Vitacura. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Tope de descuento $100.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "PF Chang’s",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Presidente Kennedy 5413",
+        "comuna": "Parque Arauco",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes",
+          "martes",
+          "miercoles"
+        ],
+        "mall": "Mall Parque Arauco"
+      },
+      {
+        "direccion": "Av. Presidente Kennedy 9001",
+        "comuna": "Las Condes",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes",
+          "martes",
+          "miercoles"
+        ],
+        "mall": "Mall Alto Las Condes"
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes",
+      "martes",
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/992/92486906-a793-4a3e-8f79-472538ccd2e3/original/Logo_PFChangs.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "PF Chang’s 40% dcto. todos los lunes, martes y miércoles ¡Lo mejor de la comida asiatica! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Isidora Goyenechea 2940, Parque Arauco y Alto Las Condes, Las Condes. No acumulable a otras promociones. Descuento máximo por pedido de $40.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Fogón del Mar",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Coquimbo",
+    "Sucursales": [
+      {
+        "direccion": "Rengo 4609",
+        "comuna": "Coquimbo",
+        "region": "Región de Coquimbo",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/512/c67bf524-71a8-43f0-b577-765960be9b34/original/Logo_Fogondelmar_.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Fogón del Mar 40% dcto. todos los miércoles Los mejores platos del mar Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.. Válido para consumo en local. Rengo 4609, Coquimbo No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $100.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "La Bifería",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Pedro de Valdivia 065",
+        "comuna": "Providencia",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "sabado"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "sabado"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/501/e15a524c-d62d-4f06-9ec7-b6ac7270e00e/original/Logo_LaBiferia1.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "La Bifería 40% dcto. todos los sábados Cortes únicos de carne a la parrilla Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Av. Pedro de Valdivia 065, Providencia. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Just Burger",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.justburger.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/492/f0a39378-d975-42f7-842f-855b07fd1d76/original/Logo_JustBurger1.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Just Burger 40% dcto. todos los lunes Solo una hamburguesa, hasta que la pruebas Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en local y www.justburger.cl. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "CUK",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.cukplacerescaseros.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes",
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "lunes",
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/471/79d9aeef-e336-4b63-99ba-3068824ce627/original/logo_cuk_.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "CUK 40% dcto. todos los lunes y miércoles Disfruta de una variedad de postres y preparaciones Recuerda: Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander. Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento. Válido en www.cukplacerescaseros.cl Sin tope de descuento. No acumulable con otras promociones. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Barceloneta",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av Vitacura 3391",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/233/41f9ac47-cf04-4871-8437-8f2db76688c8/original/500x800.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Barceloneta 40%. dcto. todos los martes ¡Disfruta una experiencia gastronómica española! Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander. Válido para consumo en local. Av Vitacura 3391, Vitacura. Tope de descuento de $40.000. No acumulable a otras promociones. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Kobo Sushi",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.kobo.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/207/1ddc7e63-d5bb-42c6-98ff-3bb21cf2a116/original/logo_kobo.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Kobo Sushi 40% dcto. todos los miércoles Delicada comida de Japón con la frescura y del toque picante del Perú Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local y en www.kobo.cl No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Local Burger",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.localburger.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "sabado"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "sabado"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/209/4a4cee41-0e9a-4a32-a2b4-5b3abaf3d0e7/original/logo_localburger.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Local Burger 40% dcto. todos los sábados ¡Disfruta las mejores hamburguesas! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local y www.localburger.cl Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Jeró",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Avenida del mar 995",
+        "comuna": "Maitencillo",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/205/eb727173-1934-4914-af6a-bbbdd1f15d7a/original/Logo_Jero.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Jeró 50% dcto. todos los jueves ¡Disfruta una experiencia gastronómica mediterránea única en Maitencillo, fusionado con los sabores y colores locales! Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Avenida del mar 995, Maitencillo No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $50.000. Vigencia: Hasta el 31 de mayo de 2026 Visitar página Condiciones y Restricciones Descuento válido todos los lunes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Fork",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.forkchile.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/049/282/c00f7d20-da41-4696-b413-6e301433fb6f/original/Logonuevo_Forknegro.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Fork 40% dcto. todos los viernes. ¡Platos preparados todos los días, frescos y sin conservantes! Recuerda que: 40% descuento: Exclusivo con tus Tarjetas de Crédito y Débito Santander. 40% dcto. todos los viernes en www.forkchile.cl y tiendas. Tope de dcto. de $40.000. No acumulable con otras promociones; Productos seleccionados en https://forkchile.cl/categoria/191/descuento-santander Aplica a productos Fork seleccionados: platos refrigerados individuales y familiares (excepto ensaladas, wraps y platos livianos, salmón a la gremolata y beef bourguignon), sopas, quiches individuales y familiares, sándwiches, cocktail congelado Fork, postres individuales y postres familiares (excepto tortas). Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Work/Café",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.workcafe.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes",
+          "jueves",
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "lunes",
+      "jueves",
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/181/6d308530-1fa2-4099-8eca-b039427cd46c/original/logo2_wk.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Work/Café 40% dcto. todos los lunes y 30% dcto. los otros días de la semana. ¡Comienza tu día en el mejor lugar, conoce todas las sucursales Work/Café! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en locales y www.workcafe.cl, 30% los otros días de la semana. Pide tu descuento al momento de pagar. Sin tope de descuento. Horarios de Atención: Lunes a jueves de 9:00 a 14:00 hrs y horario tarde de 15:30 a 17:30 hrs. Viernes de 9:00 a 14:00 hrs. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad de Huerto Sur Cafeterías SPA y Sociedad Bustorf Larsen Cía., sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Winecaina",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región de Valparaíso",
+    "Sucursales": [
+      {
+        "direccion": "Av. Borgoño 22900",
+        "comuna": "Concón",
+        "region": "Región de Valparaíso",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/173/ee04a265-248f-4ce3-8237-1533ee6cecd7/original/Logo_Winecaina_2.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Winecaina 50% dcto. todos los martes ¡Disfruta las clásicas preparaciones peruanas! Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Av. Borgoño 22900, Concón. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Tope de descuento de $50.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Visitar página Condiciones y Restricciones Descuento válido todos los lunes desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "eCook",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://ecook.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes",
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes",
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/170/74fd6133-cbee-4f49-8175-4b24d3a40da1/original/logo_ecook.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "eCook 40% dcto. todos los martes y jueves ¡Lleva tus platos favoritos con el mejor descuento! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en ecook.cl No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Sin tope de descuento. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Dominó",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Sin Tope"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/157/97b95bb4-bcb9-47bb-8647-59b6454cfbbb/original/logo_domino.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Dominó 40% dcto. todos los martes. ¡Los martes ahora son Dinámicos! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido todos los martes en la App Club Dominó y 20% dcto. en locales. Para compras en la App Club Dominó: Selecciona tu pedido > Cupones y Promos > Promos > Ingresa tu código Promocional (ingresando los 6 primeros dígitos de tu tarjeta) > Banco Santander Para compras presenciales: Pide tu descuento al momento de pagar con tus Tarjetas Santander. Sin tope de descuento. Excluye locales de aeropuerto. No acumulable a otras promociones. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "CuracaRibs",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.curacaribs.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Online"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/047/696/7ba22f3b-640d-4572-a659-50134b022c51/original/logo_actualizado_curacaribs.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "CuracaRibs 40% dcto. todos lunes online. ¡Disfruta carnes ahumadas 100% a leña! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido en www.curacaribs.cl Selecciona el medio de pago \"Tarjetas de Crédito Santander / Promo 40% día Lunes\" No acumulable a otras promociones. Descuento máximo por pedido de $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Sakura",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.sakura.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "viernes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "viernes"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/049/688/3d252a78-29a9-4af5-a9b7-2f46072ef7b0/original/Logo_Sakuranuevo.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Sakura 40% dcto. en Rolls todos los viernes. ¡Mucho más que sushi! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en locales, www.sakura.cl y venta telefónica. Tope dcto. $40.000. Para compras con despacho el monto mínimo es de $12.000. Exclusivo en categorías de Rolls y Hosomaki. Excluye combinaciones, Bento Box. No válida en días feriados. No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Corrales del Sur",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.corralesdelsur.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "30%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/052/855/d908fee1-31f1-42b4-8026-e4beb2b88254/original/Logonuevo_CorralesdelSur.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Corrales del Sur 30% dcto. todos los jueves. ¡El mejor Angus nacional en Corrales del Sur! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local y en www.corralesdelsur.cl. Exclusivo en carnes Corrales del Sur y embutidos. No acumulable a otras promociones. Ingresa los primeros 6 dígitos de tu Tarjeta como código de descuento. Descuento máximo por pedido de $100.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Sabor y Aroma",
+    "Tipo": "Nuevas Tarjetas de Crédito Santander American Express",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. Raúl Labbé 12559",
+        "comuna": "Lo Barnechea",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "domingo"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "domingo"
+    ],
+    "Beneficio": [
+      "50%",
+      "Tope $50.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/077/c88ac4c2-9e42-4db4-b9e2-9f09f92f4aaf/original/logo_sabor_y_aroma.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Sabor y Aroma 50% dcto. todos los domingo. Gastronomía peruana y fusión sushi teppanyaki. Recuerda que: Exclusivo con tus Nuevas Tarjetas de Crédito Santander American Express. Válido para consumo en local. Av. Raúl Labbé 12559, Lo Barnechea. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $50.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de mayo de 2026 Condiciones y Restricciones Descuento válido todos los domingos desde el 01 de marzo de 2026 hasta el 31 de mayo de 2026, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express.",
+    "Valido_hasta": "Válido hasta 31 de mayo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Burger King",
+    "Tipo": "Tarjetas de Crédito Santander y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/065/7b06054b-0eab-47e4-86a0-79301b1255b8/original/logo_bk.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Burger King 40% dcto. todos los jueves. ¡Disfruta las mejores burger a la parrilla, desde 1954! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander y Débito Santander. Válido en Autoking y locales, exclusivamente en mesones, no aplica a tótem de autoservicio. Descuento no aplica para productos en promociones o con descuentos. Tope descuento: $15.000. Para hacer efectivo el descuento debe ser solicitado mostrando y pagando con tus Tarjetas Santander. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Piegari",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Nueva Costanera 4092",
+        "comuna": "Vitacura",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "miercoles"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "miercoles"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/048/901/c4186db8-4663-44da-b202-b16ddb923ca8/original/Logo_Piegari.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Piegari 40% dcto. todos los miércoles. ¡Cocina italiana tradicional! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Nueva Costanera 4092, Vitacura. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Tope de descuento $100.000. Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Pastelería Riesco",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.tpriesco.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/054/f55f8e1c-d06c-4dcd-b95f-c1241df3cb94/original/logo_pasteleriariesco.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Pastelería Riesco 40% dcto. todos los martes ¡Las mejores tortas, postres y más! Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en locales y www.tpriesco.cl Solo aplica para productos marca riesco. Tope máximo $40.000. Beneficio válido para una compra por día por cliente. En compra online ingresa los 6 primeros dígitos de tu tarjeta como código de descuento. En compra presencial, debes crearte o identificarte como cliente y presentar tu Tarjeta Santander. Solo aplica para productos de marca Riesco, excluye productos de la marca NAT, Bocanboca, Amelia Donoso, Heléne de Fleurac, Le Banquet, los nietitos y otras marcas que se incorporen a las tiendas. No acumulable a otras promociones. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Melt Pizzas",
+    "Tipo": "Tarjetas de Crédito y Débito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.meltpizzas.com",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "45%"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/052/889/28ffd53b-788e-4d55-b47f-675df3b7f92c/original/Logo_ActualizadoMelt.png",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Melt Pizzas 45% dcto. todos los martes. ¡Las mejores pizzas están en Melt! Arma tu pizza como más te guste. Recuerda que: Exclusivo con tus Tarjetas de Crédito y Débito Santander. Válido en locales, App MELT y en www.meltpizzas.com No acumulable a otras promociones. Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. Excluye productos de las categorías Promos, bebidas, Holy Cheese y precios promocionales. Tope dcto. $40.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Barrica 94",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Av. José Alcalde Délano 10533",
+        "comuna": "Lo Barnechea",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "lunes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "lunes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/046/014/4ec41ed3-1fd8-473f-9d01-69b26cb05fa5/original/logo_Barrica_94.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Barrica 94 40% dcto. todos los lunes ¡Disfruta el punto de encuentro entre el vino y la gastronomía! Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido para consumo en local. Av. José Alcalde Délano 10533, Lo Barnechea No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $100.000. Se excluyen propinas, menús, happy hours. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Aquality",
+    "Tipo": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "https://www.aqualitysoluciones.cl",
+        "comuna": "",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "martes"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial",
+      "Online"
+    ],
+    "Dias": [
+      "martes"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $100.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/045/992/2e5a2c6a-c82f-49ac-9699-9929c85a2478/original/logo_aquality.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Aquality 40% dcto. todos los martes y acumula 1 Milla LATAM Pass adicional ¡Compra pescados y mariscos congelados de calidad superior! Además, acumula 1 Milla LATAM Pass adicional del 01 al 07 de cada mes. Recuerda que: Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass. Válido en www.aqualitysoluciones.cl No acumulable a otras promociones. Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento. Despacho aplica en Región Metropolitana y Punto de retiro aplica en Chicureo y Concón. Descuento máximo por pedido de $100.000. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. La bonificación de millas estructural se realizará según nivel y tarjeta de Crédito Santander LATAM Pass del cliente, más 1 milla adicional por dólar gastado por compras realizadas en campaña. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards.",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  },
+  {
+    "Bancos": "Santander",
+    "Nombre": "Al Pesto",
+    "Tipo": "Tarjetas de Crédito Santander",
+    "Segmento": "Personas",
+    "Categoria": "Restaurantes",
+    "Ciudad": "Región Metropolitana de Santiago",
+    "Sucursales": [
+      {
+        "direccion": "Boulevard Los Ingleses, Av. Chicureo Km 2",
+        "comuna": "Colina",
+        "region": "Región Metropolitana de Santiago",
+        "dias": [
+          "jueves"
+        ],
+        "mall": ""
+      }
+    ],
+    "Modalidad": [
+      "Presencial"
+    ],
+    "Dias": [
+      "jueves"
+    ],
+    "Beneficio": [
+      "40%",
+      "Tope $40.000"
+    ],
+    "url_imagen": "https://banco.santander.cl/uploads/000/045/984/7895114a-d08e-48c2-828e-6522416e6119/original/logo_al_pesto.jpg",
+    "url_sitio": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
+    "detalle_texto": "Al Pesto 40% dcto. todos los jueves. ¡Disfruta las delicias culinarias y tendencias italianas auténticas! Recuerda que: Exclusivo con tus Tarjetas de Crédito Santander. Válido para consumo en local. Boulevard Los Ingleses, Av. Chicureo Km 2, Colina. No acumulable a otras promociones. Pide tu descuento al momento de pagar. Descuento máximo por pedido de $40.000 Se excluyen propinas, menús, happy hours. 40% dcto. Viajando con Cabify con un tope de $2.000 por viaje. Vigencia: Hasta el 31 de marzo de 2026 Visitar página Condiciones y Restricciones Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​",
+    "Valido_hasta": "Válido hasta 31 de marzo de 2026",
+    "Fecha_extraccion": "2026-03-21"
+  }
+]

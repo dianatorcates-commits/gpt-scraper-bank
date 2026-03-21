@@ -1,0 +1,193 @@
+{
+	"Nombre" : "Costanera Center",
+	"Direccion" : "Av. Andrés Bello 2425",
+	"Comuna":"Providencia",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Mall Costanera Center", "Mall Costanera", "Cenco Costanera"]
+},
+{
+	"Nombre" : "Mall Alto Las Condes",
+	"Direccion" : "Av. Presidente Kennedy 9001",
+	"Comuna":"Las Condes",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Alto Las Condes", "Cenco Alto Las Condes"]
+},
+{
+	"Nombre" : "Mallplaza Egaña",
+	"Direccion" : "Av. Larraín 5862",
+	"Comuna":"La Reina",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Mall Plaza Egaña", "Plaza Egaña", "mall plaza egaña"]
+},
+{
+	"Nombre" : "Mallplaza Tobalaba",
+	"Direccion" : "Av. Camilo Henríquez 3692",
+	"Comuna":"Puente Alto",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Mall Plaza Tobalaba", "Plaza Tobalaba"]
+},
+{
+	"Nombre" : "Cenco Ñuñoa",
+	"Direccion" : "Av. José Pedro Alessandri 1166",
+	"Comuna":"Ñuñoa",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Portal La Dehesa",
+	"Direccion" : "Av. La Dehesa 1445",
+	"Comuna":"Lo Barnechea",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Portal Temuco",
+	"Direccion" : "Av. Alemania 0671",
+	"Comuna":"Temuco",
+	"Region": "Región de La Araucanía"
+},
+{
+	"Nombre" : "Mallplaza Vespucio",
+	"Direccion" : "Av. Vicuña Mackenna Oriente 7110",
+	"Comuna":"La Florida",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Mall Plaza Vespucio","Mall Vespucio"]
+},
+{
+	"Nombre" : "Mall Florida Center",
+	"Direccion" : "Av. Vicuña Mackenna Oriente 6100",
+	"Comuna":"La Florida",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Florida Center", "Cenco Florida"]
+},
+{
+	"Nombre" : "Mallplaza Oeste",
+	"Direccion" : "Av. Américo Vespucio 1501",
+	"Comuna":"Cerrillos",
+	"Region": "Región Metropolitana de Santiago",
+	"aliases": ["Mall Plaza oeste"]
+},
+{
+	"Nombre" : "Mallplaza Norte",
+	"Direccion" : "Av. Américo Vespucio 1737",
+	"Comuna":"Huechuraba",
+	"Region": "Región Metropolitana de Santiago",
+	"aliases": ["Mall Plaza norte"]
+},
+{
+	"Nombre" : "Mallplaza Alameda",
+	"Direccion" : "Av. Libertador Bernardo O'Higgins 3470",
+	"Comuna":"Estación Central",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Mallplaza Trébol",
+	"Direccion" : "Av. Jorge Alessandri 3177",
+	"Comuna":"Talcahuano",
+	"Region": "Región del Biobío"
+},
+{
+	"Nombre" : "Mallplaza Antofagasta",
+	"Direccion" : "Av. Balmaceda 2355",
+	"Comuna":"Antofagasta",
+	"Region": "Región de Antofagasta"
+},
+{
+	"Nombre" : "Mallplaza La Serena",
+	"Direccion" : "Alberto Solari 1400",
+	"Comuna":"La Serena",
+	"Region": "Región de Coquimbo"
+},
+{
+	"Nombre" : "Mall Parque Arauco",
+	"Direccion" : "Av. Presidente Kennedy 5413",
+	"Comuna":"Las Condes",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Parque Arauco","Parque Arauco (Av Presidente Kennedy 5413)"]
+},
+{
+	"Nombre" : "Arauco Maipú",
+	"Direccion" : "Av. Américo Vespucio 399",
+	"Comuna":"Maipú",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Arauco Chillán",
+	"Direccion" : "El Roble 770",
+	"Comuna":"Chillán",
+	"Region": "Región de Ñuble"
+},
+{
+	"Nombre" : "Arauco San Antonio",
+	"Direccion" : "Av. Ramón Barros Luco 105",
+	"Comuna":"San Antonio",
+	"Region": "Región de Valparaíso"
+},
+{
+	"Nombre" : "Mall Marina",
+	"Direccion" : "Av. Libertad 1348",
+	"Comuna":"Viña del Mar",
+	"Region": "Región de Valparaíso"
+},
+{
+	"Nombre" : "Mall Zofri",
+	"Direccion" : "Av. San Román s/n",
+	"Comuna":"Iquique",
+	"Region": "Región de Tarapacá"
+},
+{
+	"Nombre" : "Mall Paseo Costanera",
+	"Direccion" : "Av. Juan Soler Manfredini s/n",
+	"Comuna":"Puerto Montt",
+	"Region": "Región de Los Lagos"
+},
+{
+	"Nombre" : "Mall del Centro Concepción",
+	"Direccion" : "Barros Arana 1068",
+	"Comuna":"Concepción",
+	"Region": "Región del Biobío"
+},
+{
+	"Nombre" : "Mercado Bulnes",
+	"Direccion" : "P.º Phillips 3",
+	"Comuna":"Santiago",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Vivo Panoramico",
+	"Direccion" : "Av. Nueva Providencia 2155",
+	"Comuna":"Providencia",
+	"Region": "Región Metropolitana de Santiago",
+	"aliases": ["Vivo Panorámico", "Vivo panorámico", "Vivo Panoramico"]
+},
+{
+	"Nombre" : "Open Kennedy",
+	"Direccion" : "Av. Pdte. Kennedy 5601",
+	"Comuna":"Las Condes",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Mall Plaza Los Dominicos",
+	"Direccion" : "Av. Padre Hurtado Norte 1400",
+	"Comuna":"Las Condes",
+	"Region": "Región Metropolitana de Santiago",
+    "aliases": ["Mallplaza Los Dominicos"]
+},
+{
+	"Nombre" : "Patio Bellavista",
+	"Direccion" : "Constitución 183",
+	"Comuna":"Providencia",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+	"Nombre" : "Mall Vivo Imperio",
+	"Direccion" : "Av. Las Torres 4653",
+	"Comuna":"Peñalolén",
+	"Region": "Región Metropolitana de Santiago"
+},
+{
+    "Nombre": "Isidora 3000",
+    "Direccion": "Isidora Goyenechea 3000",
+    "Comuna": "Las Condes",
+    "Region": "Región Metropolitana de Santiago",
+    "aliases": []
+}
+
