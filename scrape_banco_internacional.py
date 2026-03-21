@@ -11,6 +11,32 @@ URL = "https://beneficios.internacional.cl/categoria/seccioneshome/restaurantes"
 LOG_DIR = Path("debug_html")
 LOG_DIR.mkdir(exist_ok=True)
 
+# ─── Carga de archivos de apoyo ───────────────────────────────────────────────
+
+def load_comunas() -> dict:
+    """Carga comunas.json y retorna dict {comuna: region}. Ignora la clave 'Comentario'."""
+    path = Path("comunas.json")
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {k: v for k, v in data.items() if k != "Comentario"}
+
+
+def load_malls() -> list:
+    """Carga malls.json (secuencia de objetos JSON, no array) y retorna lista."""
+    path = Path("malls.json")
+    if not path.exists():
+        return []
+    content = path.read_text(encoding="utf-8").strip()
+    # El archivo tiene objetos separados por comas sin brackets de array
+    content = "[" + content.rstrip(",") + "]"
+    try:
+        return json.loads(content)
+    except json.JSONDecodeError:
+        return []
+
+
+# ─── Utilidades de texto ──────────────────────────────────────────────────────
 
 def save_file(name: str, content: str) -> None:
     path = LOG_DIR / name
@@ -30,25 +56,22 @@ def normalize_space(text: str) -> str:
 def limpiar_html(raw_html: str) -> str:
     if not raw_html:
         return ""
-
     text = html.unescape(raw_html)
     text = text.replace("\xa0", " ")
-
     text = re.sub(r"(?i)<br\s*/?>", "\n", text)
     text = re.sub(r"(?i)</p\s*>", "\n", text)
     text = re.sub(r"(?i)</div\s*>", "\n", text)
     text = re.sub(r"(?i)</li\s*>", "\n", text)
-
     text = re.sub(r"<[^>]+>", " ", text)
     text = text.replace("\r", "\n")
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n+", "\n", text)
-
-    # una sola línea para JSON
     text = text.replace("\n", " ")
     text = re.sub(r"\s+", " ", text)
     return text.strip()
 
+
+# ─── Playwright helpers ───────────────────────────────────────────────────────
 
 def get_first_html(page, selectors):
     for sel in selectors:
@@ -103,58 +126,6 @@ def click_if_exists(page, selectors):
     return False, ""
 
 
-def parse_detalle_descripcion(text: str):
-    text = normalize_space(text)
-
-    dias = ""
-    vigencia = ""
-    direccion = ""
-
-    m_dia = re.search(
-        r"(?i)\b(lunes|martes|miércoles|miercoles|jueves|viernes|sábado|sabado|domingo)s?\b",
-        text,
-    )
-    if m_dia:
-        dias = m_dia.group(1).capitalize()
-        dias = dias.replace("Miercoles", "Miércoles").replace("Sabado", "Sábado")
-
-    m_vig = re.search(
-        r"(?i)(promoci[oó]n\s+v[aá]lida\s+hasta\s+.*?)(?=\s+direcciones?:|$)",
-        text,
-    )
-    if m_vig:
-        vigencia = normalize_space(m_vig.group(1)).rstrip(" .")
-
-    m_dir = re.search(r"(?i)direcciones?:\s*(.+)$", text)
-    if m_dir:
-        direccion = normalize_space(m_dir.group(1)).rstrip(" .")
-
-    return dias, vigencia, direccion
-
-
-def parse_nombre_y_beneficio(text: str):
-    text = normalize_space(text)
-    if not text:
-        return "", ""
-
-    beneficio = ""
-    nombre = ""
-
-    m_beneficio = re.search(r"(?i)(\d{1,3}\s*%)\s*de\s*descuento", text)
-    if m_beneficio:
-        beneficio = re.sub(r"\s+", "", m_beneficio.group(1))
-
-    m_nombre = re.search(
-        r"(?i)\d{1,3}\s*%\s*de\s*descuento\s+en\s+(.+?)(?=\s+ubicad[oa]s?\s+en\s*:|\s+ubicad[oa]s?\s+en\b|,\s*pagando\s+con|\s+pagando\s+con|$)",
-        text,
-    )
-    if m_nombre:
-        nombre = normalize_space(m_nombre.group(1)).strip(" ,.:;-")
-        nombre = re.sub(r"(?i)^local(?:es)?\s+presenciales?\s+", "", nombre).strip()
-
-    return nombre, beneficio
-
-
 def get_card_image_from_button(btn) -> str:
     candidates = [
         "xpath=ancestor::div[1]//img[contains(@src, '/resource/images/')]",
@@ -205,8 +176,6 @@ def open_page_ready(page, timeout_ms=60000) -> None:
 
 
 def extraer_detalle_comousar_html(page):
-    # Primero intentamos abrir el acordeón/tab, pero aunque falle
-    # igual probamos leer el DOM.
     click_if_exists(page, [
         "#headingOne1 button",
         "text=¿Cómo usar el Beneficio?",
@@ -226,7 +195,183 @@ def extraer_detalle_comousar_html(page):
     return raw_html, used_selector
 
 
+# ─── Parsers de contenido ─────────────────────────────────────────────────────
+
+def parse_dias(text: str) -> list:
+    """Extrae los días de descuento como lista de strings en minúsculas sin tildes."""
+    text_lower = text.lower()
+    DIAS_PATTERNS = [
+        (r"\blunes\b", "lunes"),
+        (r"\bmartes\b", "martes"),
+        (r"\bmi[eé]rcoles\b", "miercoles"),
+        (r"\bjueves\b", "jueves"),
+        (r"\bviernes\b", "viernes"),
+        (r"\bs[aá]bados?\b", "sabado"),
+        (r"\bdomingos?\b", "domingo"),
+    ]
+    found = []
+    for pattern, day_name in DIAS_PATTERNS:
+        if re.search(pattern, text_lower):
+            found.append(day_name)
+    return found
+
+
+def parse_beneficio(text: str) -> list:
+    """Extrae el beneficio como lista: ['XX%', 'Tope $XX.XXX'] (si aplica)."""
+    beneficios = []
+
+    m_pct = re.search(r"(\d{1,3})\s*%\s*de\s*descuento", text, re.IGNORECASE)
+    if m_pct:
+        beneficios.append(f"{m_pct.group(1)}%")
+
+    m_tope = re.search(
+        r"(?:tope|m[aá]ximo)\s+(?:de\s+)?descuento\s+\$\s*([\d.,]+)",
+        text,
+        re.IGNORECASE,
+    )
+    if m_tope:
+        monto_raw = m_tope.group(1).replace(".", "").replace(",", "")
+        try:
+            monto_int = int(monto_raw)
+            # Formato chileno con punto de miles
+            monto_str = f"${monto_int:,}".replace(",", ".")
+        except ValueError:
+            monto_str = f"${monto_raw}"
+        beneficios.append(f"Tope {monto_str}")
+
+    return beneficios
+
+
+def parse_tipo(text: str) -> str:
+    """Extrae el tipo de tarjeta del texto ('pagando con X')."""
+    m = re.search(r"pagando\s+con\s+(.+?)(?:\.|,|\s{2,}|$)", text, re.IGNORECASE)
+    if m:
+        return normalize_space(m.group(1)).strip(" .")
+    return "Tarjeta de Crédito"
+
+
+def parse_modalidad(text: str) -> list:
+    """Extrae la modalidad (Presencial, Delivery) del texto."""
+    text_lower = text.lower()
+    modalidades = []
+    if "presencial" in text_lower:
+        modalidades.append("Presencial")
+    if "delivery" in text_lower or "domicilio" in text_lower:
+        modalidades.append("Delivery")
+    if not modalidades:
+        modalidades.append("Presencial")
+    return modalidades
+
+
+def parse_nombre(texto_comousar: str) -> str:
+    """Extrae el nombre del restaurante del texto 'como usar'."""
+    m = re.search(
+        r"(?i)\d{1,3}\s*%\s*de\s*descuento\s+en\s+(?:locales?\s+presenciales?\s+)?(.+?)\s+ubicad[oa]s?\s+en\s*:?",
+        texto_comousar,
+    )
+    if m:
+        nombre = normalize_space(m.group(1)).strip(" ,.:;-")
+        # Eliminar posibles restos de "locales presenciales" si quedaron
+        nombre = re.sub(r"(?i)^locales?\s+presenciales?\s+", "", nombre).strip()
+        return nombre
+    return ""
+
+
+def parse_valido_hasta(detalle_descripcion: str) -> str:
+    """Extrae la fecha de vigencia del detalle_descripcion."""
+    m = re.search(
+        r"(?i)promoci[oó]n\s+v[aá]lida\s+hasta\s+(?:el\s+)?(.+?)(?:\s+Direcci|$)",
+        detalle_descripcion,
+    )
+    if m:
+        fecha = normalize_space(m.group(1)).rstrip(" .")
+        return f"Válido hasta {fecha}"
+    return ""
+
+
+def extraer_addresses_str(text: str) -> str:
+    """Extrae el bloque de direcciones del texto (después de 'Dirección:' o 'Direcciones:')."""
+    m = re.search(r"(?i)Direcci[oó]n(?:es)?:\s*(.+?)(?:\.\s*$|$)", text)
+    if m:
+        return normalize_space(m.group(1)).rstrip(" .")
+    return ""
+
+
+def find_region_for_commune(commune: str, comunas_map: dict, comunas_lower: dict) -> str:
+    """Retorna la región oficial para una comuna dada."""
+    if commune in comunas_map:
+        return comunas_map[commune]
+    canonical = comunas_lower.get(commune.lower())
+    if canonical:
+        return comunas_map[canonical]
+    return ""
+
+
+def find_mall_for_address(direccion: str, mall_list: list) -> str:
+    """Retorna el nombre del mall si la dirección corresponde a uno conocido."""
+    dir_lower = direccion.lower()
+    for mall in mall_list:
+        if mall.get("Nombre", "").lower() in dir_lower:
+            return mall["Nombre"]
+        for alias in mall.get("aliases", []):
+            if alias.lower() in dir_lower:
+                return mall["Nombre"]
+    return ""
+
+
+def parse_sucursales(
+    addresses_str: str,
+    dias_list: list,
+    mall_list: list,
+    comunas_map: dict,
+    comunas_lower: dict,
+) -> list:
+    """
+    Parsea la cadena 'calle 123, Comuna, calle 456, Local 1, Comuna, ...'
+    en una lista de dicts con {direccion, comuna, region, dias, mall}.
+
+    La clave para separar dirección de comuna es reconocer los tokens que
+    coinciden con una comuna chilena conocida (cargada desde comunas.json).
+    """
+    if not addresses_str:
+        return []
+
+    parts = [p.strip().rstrip(". ") for p in addresses_str.split(",")]
+    sucursales = []
+    current_parts = []
+
+    for part in parts:
+        part = part.strip()
+        if not part:
+            continue
+
+        canonical_commune = comunas_lower.get(part.lower())
+        if canonical_commune:
+            # Este token es una comuna: cierra la dirección acumulada
+            if current_parts:
+                direccion = ", ".join(current_parts).strip().upper()
+                region = find_region_for_commune(canonical_commune, comunas_map, comunas_lower)
+                mall = find_mall_for_address(direccion, mall_list)
+                sucursales.append({
+                    "direccion": direccion,
+                    "comuna": canonical_commune,
+                    "region": region,
+                    "dias": dias_list,
+                    "mall": mall,
+                })
+                current_parts = []
+        else:
+            current_parts.append(part)
+
+    return sucursales
+
+
+# ─── Scraping principal ───────────────────────────────────────────────────────
+
 def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
+    mall_list = load_malls()
+    comunas_map = load_comunas()
+    comunas_lower = {c.lower(): c for c in comunas_map}
     results = []
 
     with sync_playwright() as p:
@@ -263,32 +408,51 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
                 detalle_comousar_html, sel_como = extraer_detalle_comousar_html(page)
                 detalle_texto = limpiar_html(detalle_comousar_html)
 
-                # Logs útiles
+                # Logs de debug
                 save_file(f"modal_{i}.html", page.content())
                 save_file(f"detalle_comousar_{i}.html", detalle_comousar_html)
                 save_file(f"detalle_comousar_{i}.txt", detalle_texto)
                 save_file(f"detalle_descripcion_{i}.txt", detalle_descripcion)
-                save_file(f"selectores_{i}.txt", f"detalle_descripcion: {sel_desc}\ndetalle_comousar: {sel_como}\n")
+                save_file(f"selectores_{i}.txt",
+                          f"detalle_descripcion: {sel_desc}\ndetalle_comousar: {sel_como}\n")
 
-                dias, vigencia, direccion = parse_detalle_descripcion(detalle_descripcion)
-                nombre, beneficio = parse_nombre_y_beneficio(detalle_texto)
+                # ── Parseo de campos ──────────────────────────────────────
+                nombre = parse_nombre(detalle_texto)
+                dias_list = parse_dias(detalle_texto) or parse_dias(detalle_descripcion)
+                beneficio_list = parse_beneficio(detalle_texto)
+                tipo = parse_tipo(detalle_texto)
+                modalidad_list = parse_modalidad(detalle_texto)
+                valido_hasta = parse_valido_hasta(detalle_descripcion)
 
-                results.append(
-                    {
-                        "Banco": "Banco Internacional",
-                        "Nombre": nombre,
-                        "Categoria": "Restaurantes",
-                        "Dias": dias,
-                        "Vigencia": vigencia,
-                        "Direccion": direccion,
-                        "Beneficio": beneficio,
-                        "url_imagen": url_imagen,
-                        "url_sitio": URL,
-                        "detalle_descripcion": detalle_descripcion,
-                        "detalle_texto": detalle_texto,
-                        "Fecha_extraccion": str(date.today()),
-                    }
+                # Direcciones: preferir las del bloque 'Dirección:' en detalle_texto
+                addresses_str = extraer_addresses_str(detalle_texto)
+                if not addresses_str:
+                    addresses_str = extraer_addresses_str(detalle_descripcion)
+
+                sucursales = parse_sucursales(
+                    addresses_str, dias_list, mall_list, comunas_map, comunas_lower
                 )
+
+                # Ciudad = región de la primera sucursal (o vacío)
+                ciudad = sucursales[0]["region"] if sucursales else ""
+
+                results.append({
+                    "Bancos": "Banco Internacional",
+                    "Nombre": nombre,
+                    "Tipo": tipo,
+                    "Segmento": "Personas",
+                    "Categoria": "Restaurantes",
+                    "Ciudad": ciudad,
+                    "Sucursales": sucursales,
+                    "Modalidad": modalidad_list,
+                    "Dias": dias_list,
+                    "Beneficio": beneficio_list,
+                    "url_imagen": url_imagen,
+                    "url_sitio": URL,
+                    "detalle_texto": detalle_texto,
+                    "Valido_hasta": valido_hasta,
+                    "Fecha_extraccion": str(date.today()),
+                })
 
                 close_modal(page)
                 time.sleep(delay_sec)
@@ -308,11 +472,11 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
 def main():
     data = scrape_all(headed=True)
 
-    output = "banco_internacional_limpio_v2.json"
+    output = "banco_internacional_restaurantes.json"
     with open(output, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"Scraping terminado. Guardados {len(data)} registros en {output}")
+    print(f"Scraping terminado. Guardados {len(data)} registros en '{output}'")
     print("Logs guardados en ./debug_html/")
 
 
