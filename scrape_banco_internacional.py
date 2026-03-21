@@ -126,6 +126,21 @@ def click_if_exists(page, selectors):
     return False, ""
 
 
+def get_nombre_from_modal(page) -> str:
+    """Intenta extraer el nombre del restaurante desde el título del modal."""
+    selectors = [
+        ".modal-title",
+        "h5.modal-title",
+        ".modal-header h5",
+        ".modal-header h4",
+        ".modal-header h3",
+        "[class*='card-title']",
+        "[class*='commerce-name']",
+    ]
+    txt, _ = get_first_text(page, selectors)
+    return txt
+
+
 def get_card_image_from_button(btn) -> str:
     candidates = [
         "xpath=ancestor::div[1]//img[contains(@src, '/resource/images/')]",
@@ -266,21 +281,36 @@ def parse_modalidad(text: str) -> list:
 def parse_nombre(texto_comousar: str) -> str:
     """Extrae el nombre del restaurante del texto 'como usar'."""
     m = re.search(
-        r"(?i)\d{1,3}\s*%\s*de\s*descuento\s+en\s+(?:locales?\s+presenciales?\s+)?(.+?)\s+ubicad[oa]s?\s+en\s*:?",
+        r"(?i)\d{1,3}\s*%\s*de\s*descuento\s+en\s+(?:locales?\s+presenciales?\s+(?:de\s+)?)?(.+?)\s+ubicad[oa]s?\s+en\s*:?",
         texto_comousar,
     )
     if m:
         nombre = normalize_space(m.group(1)).strip(" ,.:;-")
-        # Eliminar posibles restos de "locales presenciales" si quedaron
-        nombre = re.sub(r"(?i)^locales?\s+presenciales?\s+", "", nombre).strip()
+        # Eliminar prefijos residuales de "locales presenciales [de]"
+        nombre = re.sub(r"(?i)^(?:locales?\s+presenciales?\s+(?:de\s+)?|de\s+)", "", nombre).strip()
+        # Eliminar sufijo de dirección: "Nombre, Av. X 123" → "Nombre"
+        m_addr = re.search(
+            r",\s*(?:Av\.?\s|Calle\s|Pje\.?\s|Pasaje\s|Camino\s|[A-ZÁÉÍÓÚÑ][a-záéíóúñ\s]+\s+\d)",
+            nombre,
+        )
+        if m_addr:
+            nombre = nombre[: m_addr.start()].strip()
         return nombre
     return ""
 
 
 def parse_valido_hasta(detalle_descripcion: str) -> str:
     """Extrae la fecha de vigencia del detalle_descripcion."""
+    # Preferir fecha concreta: "DD de MES de YYYY"
     m = re.search(
-        r"(?i)promoci[oó]n\s+v[aá]lida\s+hasta\s+(?:el\s+)?(.+?)(?:\s+Direcci|$)",
+        r"(?i)(?:promoci[oó]n\s+)?v[aá]lid[oa]?\s+hasta\s+(?:el\s+)?(\d{1,2}\s+de\s+\w+\s+de\s+\d{4})",
+        detalle_descripcion,
+    )
+    if m:
+        return f"Válido hasta el {normalize_space(m.group(1))}"
+    # Fallback: capturar hasta Dirección o punto seguido de mayúscula/fin
+    m = re.search(
+        r"(?i)promoci[oó]n\s+v[aá]lida\s+hasta\s+(?:el\s+)?(.+?)(?:\s+Direcci|\.\s+[A-Z]|$)",
         detalle_descripcion,
     )
     if m:
@@ -418,6 +448,8 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
 
                 # ── Parseo de campos ──────────────────────────────────────
                 nombre = parse_nombre(detalle_texto)
+                if not nombre:
+                    nombre = get_nombre_from_modal(page)
                 dias_list = parse_dias(detalle_texto) or parse_dias(detalle_descripcion)
                 beneficio_list = parse_beneficio(detalle_texto)
                 tipo = parse_tipo(detalle_texto)
