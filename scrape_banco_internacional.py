@@ -210,6 +210,29 @@ def extraer_detalle_comousar_html(page):
     return raw_html, used_selector
 
 
+def extraer_sucursales_accordion(page) -> str:
+    """Abre el segundo tab del acordeón y retorna el texto crudo de sucursales."""
+    click_if_exists(page, [
+        "#headingOne2 button",
+        "[href='#collapseOne2']",
+        "[data-bs-target='#collapseOne2']",
+        "text=Sucursales",
+        "text=Locales",
+        "text=Direcciones",
+        "text=Dirección",
+    ])
+    page.wait_for_timeout(500)
+
+    txt, _ = get_first_text(page, [
+        "#collapseOne2",
+        "#collapseOne2 [id*='sucursal']",
+        "#collapseOne2 [id*='detalle']",
+        "#collapseOne2 p",
+        "#collapseOne2 div",
+    ])
+    return txt
+
+
 # ─── Parsers de contenido ─────────────────────────────────────────────────────
 
 def parse_dias(text: str) -> list:
@@ -438,11 +461,14 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
                 detalle_comousar_html, sel_como = extraer_detalle_comousar_html(page)
                 detalle_texto = limpiar_html(detalle_comousar_html)
 
+                sucursales_raw = extraer_sucursales_accordion(page)
+
                 # Logs de debug
                 save_file(f"modal_{i}.html", page.content())
                 save_file(f"detalle_comousar_{i}.html", detalle_comousar_html)
                 save_file(f"detalle_comousar_{i}.txt", detalle_texto)
                 save_file(f"detalle_descripcion_{i}.txt", detalle_descripcion)
+                save_file(f"sucursales_{i}.txt", sucursales_raw)
                 save_file(f"selectores_{i}.txt",
                           f"detalle_descripcion: {sel_desc}\ndetalle_comousar: {sel_como}\n")
 
@@ -456,10 +482,14 @@ def scrape_all(headed=False, timeout_ms=60000, delay_sec=1.0):
                 modalidad_list = parse_modalidad(detalle_texto)
                 valido_hasta = parse_valido_hasta(detalle_descripcion)
 
-                # Direcciones: preferir las del bloque 'Dirección:' en detalle_texto
-                addresses_str = extraer_addresses_str(detalle_texto)
-                if not addresses_str:
-                    addresses_str = extraer_addresses_str(detalle_descripcion)
+                # Direcciones: preferir el segundo tab del acordeón
+                # Fallback: buscar bloque 'Dirección:' en los textos extraídos
+                if sucursales_raw:
+                    addresses_str = sucursales_raw
+                else:
+                    addresses_str = extraer_addresses_str(detalle_texto)
+                    if not addresses_str:
+                        addresses_str = extraer_addresses_str(detalle_descripcion)
 
                 sucursales = parse_sucursales(
                     addresses_str, dias_list, mall_list, comunas_map, comunas_lower
